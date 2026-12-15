@@ -1,0 +1,21 @@
+Algoritmo "semnome"
+Var
+// Seção de Declarações das variáveis 
+    preco,subTotal,total: real
+    nome:caracter
+    qtd, controle: inteiro
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+   para controle de 1 ate 2 faca
+   escreva("Digite o nome ")
+   leia(nome)
+   escreva("Digite o preço ")
+   leia(preco)
+   escreva("Digite o quantidade ")
+   leia(qtd)
+   subTotal<- preco * qtd
+   escreval("subTotal:",subTotal)
+   total<- total+ subTotal
+fimpara
+Fimalgoritmo

@@ -1,0 +1,46 @@
+Algoritmo "Escalas"
+Var
+// Seção de Declarações das variáveis 
+ idade: inteiro
+ contador: inteiro
+ contador1: inteiro
+ contador2: inteiro
+ contador3: inteiro
+ contador4: inteiro
+ contador5: inteiro
+ 
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+ contador:=1
+ enquanto contador < 20 faca
+ escreva("Digite a idade ")
+ leia(idade)
+  se idade <= 15 então
+ contador1:= contador1 + 1
+senão
+  se (idade >= 16) ou (idade >= 30 ) então
+ contador2:= contador2 + 1
+senão
+  se (idade >= 31) ou (idade >= 45 ) então
+ contador3:= contador3 + 1
+ senão
+  se (idade >= 46) ou (idade >= 60 ) então
+ contador4:= contador4 + 1
+ senão
+  se (idade >= 60) ou (idade >= 75 ) então
+ contador5:= contador5 + 1
+ 
+ fimse
+ fimse
+ fimse
+ fimse
+ fimse
+ contador:= contador + 1
+ fimenquanto
+ escreval("1° Faixa Etaria ", contador1)
+ escreval("2° Faixa Etaria ", contador2)
+ escreval("3° Faixa Etaria ", contador3)
+ escreval("4° Faixa Etaria ", contador4)
+ escreval("5° Faixa Etaria ", contador5)
+ escreval("% igual a ", contador1/20 * 100, )
+Fimalgoritmo

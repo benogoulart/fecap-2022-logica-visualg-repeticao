@@ -1,0 +1,27 @@
+Var
+// Seção de Declarações das variáveis 
+x,r:inteiro
+resp: caracter
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+     mudacor("vermelho", "frente")
+resp:= "s"
+enquanto (resp<>"n") e (resp<>"não") faca
+
+   leia(x)
+   r<-x*3
+   escrevaL(r)
+
+   escreval("Deseja continuar s/n ? ")
+   leia(resp)
+
+   enquanto (resp <> "n") e (resp <> "s") faca
+   escreval("Você não digitol corretamente ")
+   escreval("Digite novamente s ou n ")
+   leia(resp)
+   fimenquanto
+fimenquanto
+
+
+Fimalgoritmo

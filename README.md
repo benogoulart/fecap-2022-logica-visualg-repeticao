@@ -37,8 +37,6 @@ Exercicios e exemplos sobre estruturas de repeticao (`enquanto`, `para`, `repita
 - `Enquanto e repita.txt`
 - `Exemplo enquanto.txt`
 
-(Conteudo pendente de importacao: arquivos estavam apenas na nuvem no OneDrive no momento da organizacao.)
-
 ## Tecnologias
 
 | Tecnologia | Detalhe |

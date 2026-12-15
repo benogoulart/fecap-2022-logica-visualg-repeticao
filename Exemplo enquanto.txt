@@ -1,0 +1,18 @@
+Algoritmo "semnome"
+Var
+// Seção de Declarações das variáveis 
+       numero: inteiro
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+        escreva("Digite um número par: ")
+        leia(numero)
+
+        enquanto numero mod 2 <> 0 faca
+        escreva("Digite novamente")
+        escreva("Digite um número par:")
+        leia(numero)
+
+fimenquanto
+ escreva("Conseguiu")
+Fimalgoritmo
